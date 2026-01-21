@@ -66,7 +66,7 @@ const MagnaticWebsite = () => {
           <div className="max-w-4xl mx-auto text-center flex flex-col items-center">
             {/* HOME IMAGE */}
             <img
-              src="/image_home.jpeg"
+              src="/magnatic-website/image_home.jpeg"
               alt="Magnatic Home"
               className="w-full max-w-3xl md:max-w-5xl mb-16 rounded-3xl shadow-2xl"
             />
@@ -141,7 +141,7 @@ const MagnaticWebsite = () => {
             {/* IMAGE */}
             <div className="mb-12 relative rounded-3xl shadow-xl overflow-hidden">
               <img
-                src="/image7.jpeg"
+                src="/magnatic-website/image7.jpeg"
                 alt="About Magnatic"
                 className="w-full h-[60vh] md:h-[70vh] lg:h-[80vh] object-contain rounded-3xl"
               />
